@@ -22,7 +22,14 @@ The examples are showed on the right of the page.
 `<% my_json_hash['codes'].each do |langs| %>` starts looping through the languages inside the .json file to print the code that will retrieve the file, the only language for now is curl.
 `<% if (my_json_hash.key?("examples")) %>` checks if there is an example and if so prints it under the curl code.
 
-Rouge.highlight() makes the colors of the code and example look pretty
+`Rouge.highlight()` makes the colors of the code and example look pretty, like for example:
+
+```ERB
+<% highlightedcode = Rouge.highlight(entirecode, langs[0], 'html') %>     <!-- pretty colors -->
+```
+```ERB
+<%= Rouge.highlight(my_json_hash_pretty, 'json', 'html') %>   <!-- pretty colors -->
+```
 
 ## The Create submenu
 
