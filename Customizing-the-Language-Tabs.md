@@ -1,6 +1,6 @@
 ### How the Language Tabs Work
 
-The "language tabs" are the tabs that appear in the upper right of Slate. Users browsing the docs use them to select their programming language of choice.
+The "language tabs" are the tabs that appear in the upper right of Alaunus API. Users browsing the docs use them to select their programming language of choice.
 
 In the Markdown file, you can use named code blocks to show the right programming language at the right time. For instance, if your page has `python` and `ruby` tabs, you can put this in your Markdown:
 
