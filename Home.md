@@ -1,1 +1,1 @@
-Welcome to the slate wiki!
+Welcome to the Alaunus-API wiki!
